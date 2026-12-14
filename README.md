@@ -19,3 +19,7 @@ I'm a full-stack software engineer in Lahore, Pakistan. I build web apps with Ty
 **Frontend:** React, Next.js, Vite, Tailwind CSS<br>
 **Backend:** Node.js, Express, Django, MongoDB, PostgreSQL, Supabase<br>
 **Tooling:** Git, Docker, Vercel, Vitest
+
+#### Contact
+
+Find me on [LinkedIn](https://www.linkedin.com/in/burhanaqeel).
