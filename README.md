@@ -6,8 +6,8 @@ I'm a full-stack software engineer in Lahore, Pakistan. I build web apps with Ty
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [**Invoxa**](https://github.com/burhanaqeel/invoxa) | Invoicing app with A4 PDF previews and payment tracking. Works offline with no backend. | React, TypeScript, Vite |
-| [**PDF Merger**](https://github.com/burhanaqeel/pdf-merger) | Merges PDFs from several folders by matching file names, all in the browser. | Next.js, TypeScript, pdf-lib |
+| [**Invoxa**](https://github.com/burhanaqeel/invoxa) | Invoicing app with A4 PDF previews and payment tracking. No account or backend needed. [Live demo](https://burhanaqeel.github.io/invoxa/) | React, TypeScript, Vite |
+| [**PDF Merger**](https://github.com/burhanaqeel/pdf-merger) | Merges PDFs from several folders by matching file names, all in the browser. [Live demo](https://burhanaqeel.github.io/pdf-merger/) | Next.js, TypeScript, pdf-lib |
 | [**AudioX**](https://github.com/burhanaqeel/audiox) | Final year project: a multilingual audiobook platform in English, Urdu, Punjabi and Sindhi. I was the core developer, working with [Roshaan Shahid](https://github.com/RoshaanShahid). | Django, PostgreSQL, Redis, Docker |
 | [**GymPro**](https://github.com/burhanaqeel/gym-management-system) | Multi-branch gym management: members, trainers, classes and payments, with a tested REST API. | MongoDB, Express, React, Node.js |
 | [**AMCoder Compiler**](https://github.com/burhanaqeel/amcoder-compiler) | Full compiler pipeline for a small language, from lexer to a simulated machine, with end-to-end tests. | Python |
